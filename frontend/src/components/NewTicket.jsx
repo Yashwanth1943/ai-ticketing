@@ -82,8 +82,8 @@ export default function NewTicket({ API, onSuccess, showToast }) {
 
       <div style={{ background: "#13131f", border: "1px solid #1e1e30", borderRadius: 16, padding: 28 }}>
         <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0 20px" }}>
-          <div>{field("submitter_name", "Your Name", "text", "e.g. Rahul Sharma")}</div>
-          <div>{field("submitter_email", "Your Email", "email", "e.g. rahul@company.com")}</div>
+          <div>{field("submitter_name", "Your Name", "text", "e.g. Yashwanth")}</div>
+          <div>{field("submitter_email", "Your Email", "email", "e.g. yashwanth@company.com")}</div>
         </div>
         {field("title", "Issue Title", "text", "Brief one-line description of your issue")}
         {field("description", "Full Description", "textarea", "Provide as much detail as possible — what happened, when, and what you need")}

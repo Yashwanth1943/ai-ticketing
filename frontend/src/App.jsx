@@ -6,7 +6,7 @@ import NewTicket from "./components/NewTicket";
 import Employees from "./components/Employees";
 import Analytics from "./components/Analytics";
 
-const API = "http://localhost:8000";
+const API = "https://ai-ticketing.onrender.com";
 
 export default function App() {
   const [page, setPage] = useState("dashboard");
